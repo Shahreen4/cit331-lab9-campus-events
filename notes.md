@@ -106,3 +106,17 @@ When it is printed. The data is stored as typed and escaped for the place where 
 3. It stops PHP scripts in uploads from being accessed and stops folder listing.
 4. upload_max_filesize and post_max_size in php.ini. On my computer they are 40M and 40M.
 
+## Task 7: attack table
+
+| # | What I did | What happened | Code that stopped it |
+|---|---|---|---|
+| 1 | Added title `<img src=x onerror=alert(1)>` | Shown as text, no alert | e() |
+| 2 | Opened `events.php?q=<script>alert(1)</script>` | Text in search box, no alert | e($q) |
+| 3 | Typed delete.php in address bar | 405, no data changed | REQUEST_METHOD check |
+| 4 | Changed hidden id to abc and clicked Delete | "That event does not exist." | filter_var |
+| 5 | Uploaded a 2 MB image | Size message, nothing saved | size check |
+| 6 | Uploaded a text file renamed to .png | Image message, nothing saved | finfo and getimagesize |
+| 7 | Opened data/events.json and uploads/ | 403 for both | .htaccess files |
+| 8 | Opened `api/events.php?id=1%20OR%201=1` | 404 JSON error | FILTER_VALIDATE_INT |
+
+Something I would still improve: CSRF tokens for forms, an admin login and a real database.
