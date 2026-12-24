@@ -97,5 +97,27 @@
         "email": "society@example.edu",
         "description": "",
         "poster": null
+    },
+    {
+        "id": 10,
+        "title": "Test",
+        "category": "Social",
+        "date": "2027-03-03",
+        "place": "Lab 4",
+        "seats": 18,
+        "email": "shahreenqasim4@gmail.com",
+        "description": "",
+        "poster": null
+    },
+    {
+        "id": 11,
+        "title": "Poster Test",
+        "category": "Workshop",
+        "date": "2027-01-05",
+        "place": "Lab 2",
+        "seats": 30,
+        "email": "test@example.com",
+        "description": "",
+        "poster": "e5887b92478df143.jpg"
     }
 ]
