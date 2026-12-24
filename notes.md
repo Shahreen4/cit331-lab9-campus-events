@@ -57,3 +57,21 @@ Only known messages can be shown. Printing $_GET["msg"] directly would allow XSS
 
 4. Which array functions calculate the statistics?
 count, array_filter, array_sum, array_column and array_count_values.
+
+
+## Task 4: add
+
+1. What is Post-Redirect-Get and which problem does it solve?
+After a successful POST the server redirects to a GET page, so refreshing does not save the event twice.
+
+2. Which function validated the seats? What does it return for "ten"?
+filter_var with FILTER_VALIDATE_INT. It returns false.
+
+3. How is the date validated (two checks)?
+It must be a real date in Y-m-d form, and it must not be in the past.
+
+4. What was the message when I changed the category value in DevTools?
+Choose a category from the list.
+
+5. Where should text be escaped: when it is saved or when it is printed? Why?
+When it is printed. The data is stored as typed and escaped for the place where it is shown.

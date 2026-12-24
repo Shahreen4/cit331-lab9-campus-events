@@ -64,5 +64,38 @@
         "email": "society@example.edu",
         "description": "Present your best project to a panel and get live feedback.",
         "poster": null
+    },
+    {
+        "id": 7,
+        "title": "Web Design Meetup",
+        "category": "Talk",
+        "date": "2027-03-15",
+        "place": "Lab 2",
+        "seats": 50,
+        "email": "society@example.edu",
+        "description": "Test event",
+        "poster": null
+    },
+    {
+        "id": 8,
+        "title": "<b>Bold</b><script>alert(1)</script>",
+        "category": "Talk",
+        "date": "2027-03-15",
+        "place": "<b>Bold</b><script>alert(1)</script>",
+        "seats": 10,
+        "email": "society@example.edu",
+        "description": "XSS test",
+        "poster": null
+    },
+    {
+        "id": 9,
+        "title": "Test",
+        "category": "Talk",
+        "date": "2027-03-15",
+        "place": "Lab 2",
+        "seats": 10,
+        "email": "society@example.edu",
+        "description": "",
+        "poster": null
     }
 ]
