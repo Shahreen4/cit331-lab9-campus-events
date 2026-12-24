@@ -90,3 +90,19 @@ When it is printed. The data is stored as typed and escaped for the place where 
 2. The first header says the content is CSV. The second makes the browser download it with a filename.
 3. basename() removes folder paths, so only a file inside uploads can be deleted.
 4. fputcsv puts a value containing a comma inside quotes, so it stays in one cell.
+
+
+## Task 6: upload
+
+| Test | Result |
+|---|---|
+| Normal PNG | Thumbnail appeared, file saved with a random name |
+| File over 1 MB | Size error message, event not saved |
+| fake.jpg (really text) | "Real JPG, PNG or WEBP image" error |
+| shell.png (really PHP) | Refused with the same image error |
+
+1. finfo reads the real content of the file. The file name and browser type can be faked.
+2. A random name stops overwriting and blocks harmful names or paths.
+3. It stops PHP scripts in uploads from being accessed and stops folder listing.
+4. upload_max_filesize and post_max_size in php.ini. On my computer they are 40M and 40M.
+
