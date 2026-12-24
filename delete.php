@@ -12,6 +12,7 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST") {
 $id = filter_var($_POST["id"] ?? "", FILTER_VALIDATE_INT);
 $events = loadEvents();
 $event = $id === false ? null : findEvent($events, $id);
+
 if ($event === null) {
     redirect("events.php?msg=notfound");
 }
