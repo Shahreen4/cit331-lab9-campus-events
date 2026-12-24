@@ -34,3 +34,26 @@ So nobody can download events.json, including email addresses, through the brows
 
 5. What would happen if two visitors saved at the same instant without a lock?
 One write could overwrite or damage the other, and data would be lost.
+
+
+## Task 3: list
+
+| Address | Events shown |
+|---|---|
+| category=Workshop | 2 |
+| when=upcoming | 4 |
+| when=past | 2 |
+| q=lab | 3 |
+| category=Talk&when=past | 0 |
+
+1. What does `use ($category, $when, $q, $today)` do in the filter function?
+It passes these outside variables into the function so it can use them.
+
+2. Why is the date compared as a string and why does this work?
+YYYY-MM-DD has the year first and fixed widths, so text order is the same as date order.
+
+3. Why are the flash messages looked up in an array instead of printed?
+Only known messages can be shown. Printing $_GET["msg"] directly would allow XSS.
+
+4. Which array functions calculate the statistics?
+count, array_filter, array_sum, array_column and array_count_values.
