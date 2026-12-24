@@ -75,3 +75,18 @@ Choose a category from the list.
 
 5. Where should text be escaped: when it is saved or when it is printed? Why?
 When it is printed. The data is stored as typed and escaped for the place where it is shown.
+
+## Task 5: delete and export
+
+| Address | Status | What the page shows |
+|---|---|---|
+| events.php | 200 | Events list |
+| delete.php | 405 | Method Not Allowed message |
+| nonexistent.php | 404 | Not Found page |
+| data/events.json | 403 | Forbidden |
+| export.php | 200 | CSV file downloads |
+
+1. Delete uses POST because links can be prefetched or crawled, which could delete data by accident.
+2. The first header says the content is CSV. The second makes the browser download it with a filename.
+3. basename() removes folder paths, so only a file inside uploads can be deleted.
+4. fputcsv puts a value containing a comma inside quotes, so it stays in one cell.
